@@ -30,12 +30,12 @@ Full profile: [github.com/mathemage](https://github.com/mathemage)
 ### 🤝 Client Projects
 - [Alza-AI-enablement-eng-2026_v1](https://github.com/mathemage/Alza-AI-enablement-eng-2026_v1) — backend-only Gmail AI assistant that analyzes messages and attachments, uses live search, and replies in the original thread [Python, FastAPI, Gmail API, Gemini, Google Cloud]
 - [gem-github-hooks](https://github.com/mathemage/gem-github-hooks) — Standalone catalog of 30 GitHub Actions workflows for modern C# and ASP.NET Core repositories [YAML, GitHub Actions, C#, .NET, ASP.NET Core]
-- [abugo-loom-2026](https://github.com/mathemage/abugo-loom-2026) — Abugo job assignment repo with task brief, notes, and deliverables [Python, Markdown]
-- [preference-model-initial-assessment](https://github.com/mathemage/preference-model-initial-assessment) — RL-style Llama decoder block assessment with scratch-built RMSNorm, RoPE, GQA, and SwiGLU plus automated judge/test validation [Python, PyTorch, pytest, GitHub Actions]
-- [mindwell-assignment-ai-engineer-2026](https://github.com/mathemage/mindwell-assignment-ai-engineer-2026) — production-ready CBT assistant MVP with cited RAG answers, multi-agent safety checks, and privacy controls [Python, FastAPI, PostgreSQL]
-- [mindwell-assignment-2026](https://github.com/mathemage/mindwell-assignment-2026) — AI CBT assistant MVP with RAG, safety guardrails, privacy-first handling, and evaluation tooling [Python, FastAPI, PostgreSQL]
-- [tv-nova-ai-assignment-2026](https://github.com/mathemage/tv-nova-ai-assignment-2026) — TV audience share forecasting pipeline with EDA, deep-learning models, and Dockerized prediction service [Python, PyTorch, FastAPI]
-- [scio-assignment-2026](https://github.com/mathemage/scio-assignment-2026) — real-time student progress monitor with teacher/student roles, QR group joining, and chat-based tracking [Python, FastAPI, React]
+- [abugo-loom-2026](https://github.com/mathemage/abugo-loom-2026) — Abugo client project with brief, notes, and deliverables [Python, Markdown]
+- [preference-model](https://github.com/mathemage/preference-model-initial-assessment) — RL-style Llama decoder block implementation with scratch-built RMSNorm, RoPE, GQA, and SwiGLU plus automated judge/test validation [Python, PyTorch, pytest, GitHub Actions]
+- [mindwell-ai-engineer-2026](https://github.com/mathemage/mindwell-assignment-ai-engineer-2026) — production-ready CBT assistant MVP with cited RAG answers, multi-agent safety checks, and privacy controls [Python, FastAPI, PostgreSQL]
+- [mindwell-2026](https://github.com/mathemage/mindwell-assignment-2026) — AI CBT assistant MVP with RAG, safety guardrails, privacy-first handling, and evaluation tooling [Python, FastAPI, PostgreSQL]
+- [tv-nova-ai-2026](https://github.com/mathemage/tv-nova-ai-assignment-2026) — TV audience share forecasting pipeline with EDA, deep-learning models, and Dockerized prediction service [Python, PyTorch, FastAPI]
+- [scio-2026](https://github.com/mathemage/scio-assignment-2026) — real-time student progress monitor with teacher/student roles, QR group joining, and chat-based tracking [Python, FastAPI, React]
 
 ### 🧪 Personal Projects
 - [boulder-daddy](https://github.com/mathemage/boulder-daddy) — professional [bouldering coaching website](https://boulder-daddy.vercel.app/) with service details, pricing, booking, testimonials, contact form, and Instagram integration [Next.js, Tailwind CSS]
