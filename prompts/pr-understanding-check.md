@@ -1,22 +1,13 @@
 # PR Understanding Check
 
-Before submitting a significant pull request, help me verify that I understand the changes I have made through AI-assisted development.
+For significant changes, open a draft PR or use the existing draft. Skip the check for trivial changes.
 
-Inspect the current diff, relevant code and available test results. Then ask me these five questions without revealing the answers first:
+Link me directly to the draft’s **Files changed** tab. Inspect the diff, relevant code and test results. Briefly flag the main risk and distinguish checks that ran from those still unverified.
 
-1. What exactly did I change?
-2. How does it work?
-3. Why did I choose this solution?
-4. Under what circumstances can it fail?
-5. How did I verify that it works?
+Before marking the PR ready for review, offer these choices and wait for my reply.
 
-Let me answer in my own words without looking at the code. Then compare my answers against the actual implementation.
+- **Self-check** — I’ve reviewed the diff and thought through how the change could fail. No written explanation needed.
+- **One question** — Ask one short question specific to the diff, then wait. Check my answer against the code and tests. If I missed something, explain it briefly and leave the PR in draft until I confirm.
+- **Skip** — Continue without checking my understanding.
 
-- Identify factual errors, gaps in understanding and unsupported assumptions.
-- Distinguish tests that actually ran from tests merely proposed.
-- If I misunderstand something, explain it using the relevant code and verify my understanding with a follow-up question.
-- Finish with READY or NOT READY, strictly in terms of my understanding of the changes.
-
-Be concise but rigorous. Focus on meaningful technical decisions and their consequences, not memorization of individual lines. Do not modify the code or submit the PR for me.
-
-The goal is not to restrict AI-generated code, but to ensure that I can take engineering responsibility for its quality and behavior.
+Keep the PR in draft while waiting. I can skip at any point. Self-check, Skip or a satisfactory answer completes the check.
