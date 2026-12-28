@@ -44,6 +44,9 @@ Full profile: [github.com/mathemage](https://github.com/mathemage)
 - [noema-forge](https://github.com/mathemage/noema-forge) — [journaling web app](https://noema-forge.vercel.app/) for turning raw thoughts into clearer, searchable reflections [Node.js, Python, Markdown]
 - [SleepOps](https://github.com/mathemage/SleepOps) — constraint-driven [sleep operating system](https://sleep-ops.vercel.app/) that turns work schedules, morning routines, and shutdown deadlines into protected sleep rules [Next.js, React, TypeScript, Tailwind CSS, PWA, Vitest, Playwright, GitHub Actions]
 
+## Engineering Practices
+- [Feature Acceptance Check](prompts/feature-acceptance-check.md)
+
 ## 📚 Publications, Presentations, Talks
 - [endgames-master-thesis](https://github.com/mathemage/endgames-master-thesis) — MSc thesis on combinatorial game theory endgames
 - [AlphaGo-presentation](https://github.com/mathemage/AlphaGo-presentation) — slides on “Mastering the Game of Go”
