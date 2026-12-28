@@ -47,6 +47,7 @@ Full profile: [github.com/mathemage](https://github.com/mathemage)
 ## Engineering Practices
 - [Feature Acceptance Check](prompts/feature-acceptance-check.md)
 - [Implementation Pace](prompts/implementation-pace.md)
+- [PR Understanding Check](prompts/pr-understanding-check.md)
 
 ## 📚 Publications, Presentations, Talks
 - [endgames-master-thesis](https://github.com/mathemage/endgames-master-thesis) — MSc thesis on combinatorial game theory endgames
